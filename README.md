@@ -10,6 +10,14 @@ The main pipeline uses five-fold cross-validation to generate out-of-fold predic
 
 The project was developed as part of an Arabic text classification competition.
 
+## Competition
+
+This project was developed for the **Arabic Medical Question Classification – FITE NLP 2026** competition.
+
+- **Platform:** Kaggle
+- **Competition:** [Arabic Medical Question Classification – FITE NLP 2026](https://www.kaggle.com/competitions/arabic-medical-question-classification-fite-nlp-2026)
+- **Leaderboard:** [View Competition Leaderboard](https://www.kaggle.com/competitions/arabic-medical-question-classification-fite-nlp-2026/leaderboard)
+
 ## Methodology
 
 The classification pipeline consists of several stages:

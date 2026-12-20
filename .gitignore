@@ -1,0 +1,17 @@
+﻿# Data & CV artifacts
+*.csv
+*.npy
+*.npz
+*.parquet
+*.rar
+*.zip
+cv/
+outputs/
+checkpoints/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
